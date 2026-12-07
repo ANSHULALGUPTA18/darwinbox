@@ -1,0 +1,27 @@
+Arjun Mehta
+arjun.mehta@example.com | +91 97411 22334 | github.com/arjun-builds
+
+OBJECTIVE
+Final-year CS student looking for a full-stack or backend role.
+
+EDUCATION
+B.Tech Computer Science, VIT Vellore
+2022 - 2026  |  CGPA 8.4
+
+INTERNSHIP
+Software Engineering Intern, QuickKart
+May 2025 - Jul 2025
+- Built React components for the seller dashboard and fixed 25+ UI bugs
+- Wrote Node.js and Express APIs backed by MongoDB
+
+PROJECTS
+CampusConnect - React, Node.js, MongoDB
+- Event discovery app for college clubs, used by 1,500+ students
+StockSense - Python, Flask, scikit-learn
+- Predicts next-day stock direction with a random forest; 58% accuracy on backtest
+
+SKILLS
+JavaScript, React, Node.js, Express.js, MongoDB, Python, Flask, Git, HTML, CSS, Java, Data Structures
+
+ACHIEVEMENTS
+- Finalist, Smart India Hackathon 2024

@@ -1,0 +1,30 @@
+Senior Backend Engineer - Payments Platform
+
+About Us
+We are a Bengaluru-based fintech processing over 2 million transactions a day for small businesses across India. We use Slack, Notion and Google Workspace.
+
+What You'll Do
+- Design and build REST APIs for our merchant payments and settlement services
+- Own services end to end: design, code review, deployment and on-call
+- Work with product and data teams to ship features in two-week sprints
+- Improve reliability and latency of high-throughput services
+
+Requirements
+- 4+ years of experience building backend services in production
+- Strong Python, with hands-on experience in Django or FastAPI
+- Solid PostgreSQL skills: schema design, indexing, query tuning
+- Experience deploying on AWS (EC2, S3, RDS, Lambda)
+- Docker and Kubernetes in production
+- CI/CD pipelines and writing unit tests (pytest)
+- Redis for caching and rate limiting
+
+Nice To Have
+- Kafka or another event streaming platform
+- Terraform / infrastructure as code
+- GraphQL
+- Experience in payments or fintech
+
+What We Offer
+- Competitive salary and ESOPs
+- Health insurance for you and your family
+- Hybrid work, 3 days in office

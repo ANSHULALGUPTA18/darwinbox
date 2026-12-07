@@ -1,0 +1,23 @@
+Forward Deployed Engineer (FDE1)
+
+The Role
+Forward Deployed Engineers sit between our product and our enterprise customers. You will work directly with HR and IT teams at large companies to configure, integrate and extend our HRMS platform, and you will build small AI-powered tools that solve their specific problems.
+
+What You'll Do
+- Work in a customer-facing role, running discovery calls and turning messy requirements into working solutions
+- Build integrations with customer systems (payroll, ATS, SSO) using REST APIs and webhooks
+- Prototype internal tools and AI workflows quickly, often in Python
+- Write SQL to investigate data issues and validate migrations
+- Package and deploy small services with Docker on AWS
+
+What We're Looking For
+- 1-3 years of experience in software engineering, solutions engineering or a similar role
+- Good Python and SQL
+- Comfortable working with REST APIs, JSON and OAuth / SSO flows
+- Hands-on experience using LLMs and prompt engineering to build something real
+- Clear communication with non-technical stakeholders
+
+Good To Have
+- RAG pipelines or LangChain
+- Streamlit or React for quick internal UIs
+- Experience with HR tech or enterprise SaaS

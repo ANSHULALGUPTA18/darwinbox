@@ -1,0 +1,28 @@
+Frontend Engineer (React)
+
+About Us
+We build hiring software used by recruiters at 1,200+ companies. Our team is small, ships weekly, and cares a lot about how the product feels to use.
+
+What You'll Do
+- Build and own features in our recruiter-facing web app, written in React and TypeScript
+- Work closely with designers to turn Figma mockups into fast, accessible screens
+- Integrate with our REST APIs and help shape new endpoints with the backend team
+- Improve performance and test coverage across the app
+
+Requirements
+- 2+ years of experience building production web applications
+- Strong JavaScript and TypeScript
+- React, including hooks and state management (Redux or similar)
+- Solid HTML and CSS, responsive layouts
+- Writing tests with Jest / React Testing Library
+- Comfortable working with REST APIs and Git
+
+Nice To Have
+- Next.js
+- GraphQL
+- Tailwind CSS
+- Experience with accessibility (WCAG)
+
+What We Offer
+- Remote-first, with a yearly team offsite
+- Learning budget and the latest MacBook

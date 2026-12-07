@@ -1,0 +1,16 @@
+Senior Backend Engineer
+
+We are looking for a backend engineer to join our payments team. You will design and build REST APIs and own services end to end.
+
+Responsibilities
+- Build services in Python and Django
+- Work with PostgreSQL and Redis
+
+Requirements
+- 4+ years of experience
+- AWS, Docker, Kubernetes
+
+Nice to have
+- Kafka
+
+We are an equal opportunity employer. Apply now!

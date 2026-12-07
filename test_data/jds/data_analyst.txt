@@ -1,0 +1,20 @@
+Job Title: Data Analyst - Growth
+
+We're looking for a data analyst to help our growth team understand acquisition, activation and retention.
+
+Responsibilities:
+- Build and maintain dashboards in Tableau or Power BI for weekly business reviews
+- Write SQL to answer ad-hoc questions from marketing and product
+- Run A/B testing analysis and explain the results to non-technical stakeholders
+- Clean and analyse data in Python (Pandas)
+
+Requirements:
+- 2+ years of experience in an analytics role
+- Strong SQL and advanced Excel
+- Experience with Tableau or Power BI
+- Python with Pandas for analysis
+- Good grasp of statistics
+
+Preferred:
+- Snowflake or BigQuery
+- dbt or Airflow
