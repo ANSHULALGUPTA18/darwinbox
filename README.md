@@ -3,6 +3,7 @@
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://darwinbox-kah4aktvuihpt6fqtdiych.streamlit.app)
 
 **Live app:** https://darwinbox-kah4aktvuihpt6fqtdiych.streamlit.app
+**Demo video (2 min):** https://www.loom.com/share/841a222c15964b62888a48912b793a73
 **Source code:** https://github.com/ANSHULALGUPTA18/darwinbox
 
 A Streamlit app where a recruiter uploads a resume (PDF / DOCX / TXT), pastes a job description, and gets back:
@@ -31,6 +32,7 @@ It runs fully offline with no API key. An LLM is optional and only used to rephr
 | Deliverable from the brief | Location |
 |---|---|
 | Working prototype | [Live app](https://darwinbox-kah4aktvuihpt6fqtdiych.streamlit.app) · run locally with `streamlit run app.py` |
+| Demo recording (normal run + edge case) | [Loom video](https://www.loom.com/share/841a222c15964b62888a48912b793a73) |
 | Self-created test data | [`test_data/`](test_data/) (realistic resumes, broken edge-case files, 5 JDs) |
 | Write-up: problem breakdown, edge cases, what's next | This README, sections below |
 | Tests | [`tests/`](tests/) (94 tests, including headless UI tests) |
