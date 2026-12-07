@@ -1,5 +1,10 @@
 # Resume vs JD Matcher
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://darwinbox-resume-matcher.streamlit.app)
+
+**Live app:** https://darwinbox-resume-matcher.streamlit.app
+**Source code:** https://github.com/ANSHULALGUPTA18/darwinbox
+
 A Streamlit app where a recruiter uploads a resume (PDF / DOCX / TXT), pastes a job description, and gets back:
 
 - a **match score** they can trace back to individual skills, with no black-box number
@@ -8,6 +13,27 @@ A Streamlit app where a recruiter uploads a resume (PDF / DOCX / TXT), pastes a 
 - a **5-line summary** to copy or download, along with a full JSON report
 
 It runs fully offline with no API key. An LLM is optional and only used to rephrase the questions.
+
+**Try it in 10 seconds:** open the live app, pick a scenario from **"Load a test scenario"** in the sidebar and click **Analyse match**. The edge cases (scanned PDF, corrupted file, keyword-stuffed resume...) are in the same list.
+
+### Screenshots
+
+| Match score, KPIs and skill breakdown | Screening questions |
+|---|---|
+| ![Results](docs/screenshots/02_results_skills.png) | ![Questions](docs/screenshots/03_screening_questions.png) |
+
+| Upload screen | Keyword-stuffed resume flagged |
+|---|---|
+| ![Home](docs/screenshots/01_home.png) | ![Keyword stuffing](docs/screenshots/04_keyword_stuffed_summary.png) |
+
+### Where things are in this repo
+
+| Deliverable from the brief | Location |
+|---|---|
+| Working prototype | [Live app](https://darwinbox-resume-matcher.streamlit.app) · run locally with `streamlit run app.py` |
+| Self-created test data | [`test_data/`](test_data/) (realistic resumes, broken edge-case files, 5 JDs) |
+| Write-up: problem breakdown, edge cases, what's next | This README, sections below |
+| Tests | [`tests/`](tests/) (94 tests, including headless UI tests) |
 
 ---
 
