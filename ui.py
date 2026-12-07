@@ -36,7 +36,8 @@ CSS = """
   --db-critical: #DC3C3D;
   --db-neutral: #9C9C9C;
 }
-[data-testid="stMainBlockContainer"], .block-container { padding-top: 2.2rem; max-width: 1240px; }
+/* top padding clears Streamlit Cloud's toolbar (Share / GitHub icons), which isn't shown locally */
+[data-testid="stMainBlockContainer"], .block-container { padding-top: 4.75rem; padding-bottom: 4rem; max-width: 1240px; }
 [data-testid="stSidebarContent"] { padding-top: 0.25rem; }
 
 /* header */
